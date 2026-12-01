@@ -20,7 +20,7 @@ SKILL_OF = {
     '구조': 'design-structure', '통신': 'design-communication', '성능': 'design-performance',
     '분할': 'design-partitioning', '찾기': 'design-partitioning', '일관성': 'design-consistency',
     '복제': 'design-replication', '충돌': 'design-conflict-ordering', '순서': 'design-conflict-ordering',
-    '조정': 'design-coordination', '장애': 'design-failure',
+    '조정': 'design-coordination', '장애': 'design-failure', '저장': 'design-storage',
     '확장': 'design-scaling', '배포': 'design-deployment', '관측': 'design-observability', '보안': 'design-security',
 }
 
@@ -91,8 +91,21 @@ def build(data, subject, root):
 LINKS = '관련-주제.md'
 MAX_SEE = 2
 
+def see_overrides():
+    """과목 설정의 topic_see: {주제 이름: [태그]} → 그 강의의 그 주제만 SEE 규칙 대신 이 태그로 링크. 키는 (과목, 강 번호, 주제)."""
+    out = {}
+    sd = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'subjects')
+    for fn in sorted(os.listdir(sd)):
+        if fn.endswith('.json'):
+            c = json.load(open(os.path.join(sd, fn)))
+            for L in c.get('lectures', []):
+                for t, tgs in L.get('topic_see', {}).items():
+                    out[(c['subject'], L.get('lec'), t)] = tgs
+    return out
+
 def links(root):
     """모든 스킬의 references 를 훑어, 보조 태그가 가리키는 스킬마다 관련-주제.md 를 새로 쓴다."""
+    over = see_overrides()
     skills = sorted(set(SKILL_OF.values()))
     inv = {sk: [] for sk in skills}
     for sk in skills:
@@ -112,7 +125,8 @@ def links(root):
                     gist = next((x for x in lines[i + 1:i + 3] if x.strip() and not x.startswith('###')), '')
                     gist = gist[:90] + ('…' if len(gist) > 90 else '')
                     targets = []
-                    for tg in tagger.extras(title):
+                    m = re.match(r'(\d+)강', fn)
+                    for tg in over.get((subj, int(m.group(1)) if m else None, title), tagger.extras(title)):
                         t = SKILL_OF.get(tg)
                         if t and t != sk and t not in targets:
                             targets.append(t)

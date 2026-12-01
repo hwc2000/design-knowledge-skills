@@ -24,6 +24,7 @@
 | `design-conflict-ordering` | 동시에 쓰면 무엇이 먼저인가 |
 | `design-coordination` | 누가 결정하나 (락·리더) |
 | `design-failure` | 죽으면 어떻게 알고 견디나 |
+| `design-storage` | 쓴 것을 어떻게 남기고 언제 지우나 |
 | `design-scaling` | 사용자가 늘면 어떻게 늘리나 (부하 분산·용량) |
 | `design-deployment` | 어디서 돌리고 어떻게 바꾸나 (실행 환경·IaC·배포) |
 | `design-observability` | 무슨 일이 일어나는지 어떻게 아나 |

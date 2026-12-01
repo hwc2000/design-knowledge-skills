@@ -54,7 +54,8 @@ design-consistency, design-replication
 - `references/분산처리/17강-클라이언트-중심-일관성과-최종-일관성.md` (주제 2개)
 - `references/분산처리/18강-버전-관리와-충돌-해소-패턴.md` (주제 35개)
 - `references/분산처리/19강-복제-프로토콜과-Quorum.md` (주제 1개)
+- `references/분산처리/23강-로그-기반-저장과-Consistent-Core-패턴.md` (주제 1개)
 
 **다른 스킬의 관련 주제** (보조 태그)
-- `references/관련-주제.md` (주제 1개) — 이 스킬 질문에 걸치는 다른 스킬의 주제 링크. 질문이 이 스킬 범위를 넘으면 여기서 찾는다.
+- `references/관련-주제.md` (주제 2개) — 이 스킬 질문에 걸치는 다른 스킬의 주제 링크. 질문이 이 스킬 범위를 넘으면 여기서 찾는다.
 <!-- /INDEX -->
