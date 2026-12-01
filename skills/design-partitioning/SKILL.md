@@ -52,6 +52,9 @@ design-replication (나눈 조각을 복제), design-consistency
 - `references/분산처리/11강-네이밍-DNS-Service-Discovery.md` (주제 10개)
 
 **인프라**
+- `references/인프라/10강-컨테이너와-Docker-이미지를-만들고-실행한다.md` (주제 1개)
+- `references/인프라/11강-쿠버네티스-기본-원하는-개수로-유지하고-끊김-없이-바꾸.md` (주제 3개)
+- `references/인프라/12강-쿠버네티스-운영과-CI-CD-설정을-분리하고-자원을-정.md` (주제 1개)
 - `references/인프라/인프라-설계.md` (주제 1개)
 
 **다른 스킬의 관련 주제** (보조 태그)

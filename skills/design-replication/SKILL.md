@@ -66,5 +66,5 @@ design-consistency, design-failure, design-coordination (리더 선출)
 - `references/인프라/인프라-설계.md` (주제 1개)
 
 **다른 스킬의 관련 주제** (보조 태그)
-- `references/관련-주제.md` (주제 44개) — 이 스킬 질문에 걸치는 다른 스킬의 주제 링크. 질문이 이 스킬 범위를 넘으면 여기서 찾는다.
+- `references/관련-주제.md` (주제 46개) — 이 스킬 질문에 걸치는 다른 스킬의 주제 링크. 질문이 이 스킬 범위를 넘으면 여기서 찾는다.
 <!-- /INDEX -->

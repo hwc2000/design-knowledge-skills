@@ -50,5 +50,11 @@ design-deployment (비밀값 주입·설정 분리), design-observability (감�
 
 <!-- INDEX -->
 **인프라**
+- `references/인프라/10강-컨테이너와-Docker-이미지를-만들고-실행한다.md` (주제 5개)
+- `references/인프라/12강-쿠버네티스-운영과-CI-CD-설정을-분리하고-자원을-정.md` (주제 3개)
+- `references/인프라/14강-장애-대응과-복구-그리고-AIOps.md` (주제 4개)
 - `references/인프라/인프라-설계.md` (주제 8개)
+
+**다른 스킬의 관련 주제** (보조 태그)
+- `references/관련-주제.md` (주제 14개) — 이 스킬 질문에 걸치는 다른 스킬의 주제 링크. 질문이 이 스킬 범위를 넘으면 여기서 찾는다.
 <!-- /INDEX -->
